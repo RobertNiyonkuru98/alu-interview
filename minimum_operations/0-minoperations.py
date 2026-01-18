@@ -4,6 +4,7 @@ A function that copies and pastes a x-ter
 to occur n times or below but not above
 """
 
+
 def minOperations(n):
     """Calculations of operations to get
 
